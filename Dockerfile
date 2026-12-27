@@ -14,7 +14,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o tt-exporter cmd/tt-exporter/main.go
 
 # Final stage
-FROM python:3.12-slim-bookworm
+FROM python:3.15-slim-bookworm
 
 WORKDIR /root/
 
